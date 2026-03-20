@@ -1,0 +1,40 @@
+body {
+  background-color: #d46a85;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial;
+}
+
+.quiz-container {
+  text-align: center;
+}
+
+.quiz-box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #cde0dc;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a8cfc8;
+}
+
+.skip {
+  background: #ddd;
+}

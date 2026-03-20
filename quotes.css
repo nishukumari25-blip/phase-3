@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background: darkkhaki;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .quote-box {
+    background: indianred;
+    padding: 25px;
+    width: 350px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-size: 20px;
+  }
+  
+  h2 {
+    margin-bottom: 15px;
+  }
+  
+  #quote {
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+  
+  button {
+    padding: 10px 15px;
+    background: #2196f3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
